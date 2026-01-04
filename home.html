@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Productivity Hub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header / Home Page -->
+  <header id="home">
+    <div class="container">
+      <h1>Smart Productivity Hub</h1>
+      <p>Manage your tasks, focus time, and notes efficiently!</p>
+
+      <!-- Navigation Buttons -->
+      <div class="home-buttons">
+        <a href="tasks.html" class="btn">Tasks</a>
+        <a href="focus.html" class="btn">Focus Timer</a>
+        <a href="notes.html" class="btn">Notes</a>
+        <a href="dashboard.html" class="btn">Dashboard</a>
+      </div>
+    </div>
+  </header>
+
+  <script>
+    // Optional: Button click animation or alert (if needed)
+    const buttons = document.querySelectorAll('.home-buttons .btn');
+    buttons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        console.log(`Navigating to ${btn.textContent} page`);
+      });
+    });
+  </script>
+</body>
+</html>

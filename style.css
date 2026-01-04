@@ -1,0 +1,264 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Body */
+body {
+  background: #f5f7fa;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Container */
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+  text-align: center;
+}
+
+/* Header */
+header {
+  background:#87CEEB;
+  color: white;
+  padding: 80px 20px;
+  border-radius: 0 0 20px 20px;
+}
+
+header h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+header p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+header button {
+  padding: 15px 30px;
+  font-size: 1rem;
+  border: none;
+  background:blue;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+header button:hover {
+  background:#0288d1;
+}
+/* Tasks Section */
+.task-input {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 15px;
+}
+
+.task-input input {
+  padding: 10px;
+  width: 70%;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.task-input button {
+  padding: 10px 20px;
+  margin-left: 10px;
+  border: none;
+  background: blue;  /* Orange button */
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.task-input button:hover {
+  background: #e68a00;
+}
+
+/* Task List */
+#task-list {
+  list-style: none;
+  padding: 0;
+}
+
+#task-list li {
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+  display: flex;
+  justify-content: space-between;
+  cursor: pointer;
+}
+
+#task-list li.completed {
+  text-decoration: line-through;
+  color: #888;
+}
+body {
+  font-family: Arial, sans-serif;
+  background: #e3f2fd;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.app {
+  background: white;
+  padding: 30px;
+  width: 300px;
+  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+h1 {
+  color: #0277bd;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 15px 0;
+  border-radius: 8px;
+  border: 1px solid #90caf9;
+}
+
+.time {
+  font-size: 40px;
+  margin: 15px 0;
+  color: #01579b;
+}
+
+.buttons button {
+  margin: 5px;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 6px;
+  background: #0288d1;
+  color: white;
+  cursor: pointer;
+}
+
+.buttons button:hover {
+  background: #01579b;
+}
+
+#session-info {
+  margin-top: 15px;
+  font-weight: bold;
+  color: green;
+}
+.sound-toggle {
+  display: block;
+  margin-top: 10px;
+  font-size: 14px;
+  color: #333;
+}
+textarea {
+  width: 100%;
+  height: 160px;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #90caf9;
+  resize: none;
+  margin-bottom: 10px;
+}
+
+.nav-link {
+  margin-top: 15px;
+  font-size: 14px;
+}
+.card {
+  background: #e1f5fe;
+  padding: 20px;
+  margin: 15px 0;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.card h2 {
+  color: #0277bd;
+  margin-bottom: 10px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 8px 15px;
+  background: #0288d1;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  margin-top: 10px;
+}
+
+.btn:hover {
+  background: #01579b;
+}
+
+ul#task-summary {
+  padding-left: 20px;
+}
+.home-buttons {
+  margin-top: 20px;
+}
+
+.home-buttons .btn {
+  display: inline-block;
+  margin: 8px;
+  padding: 10px 20px;
+  background: #03a9f4;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.home-buttons .btn:hover {
+  background: #0288d1;
+}
+.navbar {
+  background: #0288d1;
+  padding: 12px 20px;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin: 5px 10px;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.navbar a:hover {
+  color: #ffeb3b;
+}
+
+.navbar .logo {
+  font-size: 18px;
+}
+/* NAVBAR */
+.navbar {
+  position: fixed;          /* eppudu top lo */
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: #0288d1;
+  padding: 12px 0;
+  display: flex;
+  justify-content: center;
+  z-index: 1000;
+}
+

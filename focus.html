@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Focus Timer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+
+  <div class="app" id="focus-timer">
+    <h1>🎯 Focus Timer</h1>
+
+    <input type="number" id="set-minutes" placeholder="Set focus minutes" min="1">
+
+    <div class="time">
+      <span id="minutes">00</span> :
+      <span id="seconds">00</span>
+    </div>
+
+    <div class="buttons">
+      <button id="start-timer">Start</button>
+      <button id="pause-timer">Pause</button>
+      <button id="reset-timer">Reset</button>
+    </div>
+    <label class="sound-toggle">
+  <input type="checkbox" id="sound-toggle" checked>
+  🔔 Sound ON
+</label>
+
+    <p id="session-info"></p>
+  </div>
+  <p class="nav-link">
+      <a href="home.html">home</a> 
+      <a href="notes.html">notes</a>
+    </p>
+
+  <script src="focus.js"></script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Productivity Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app">
+    <h1>📊 My Productivity Dashboard</h1>
+
+    <!-- Focus Timer Summary -->
+    <div class="card">
+      <h2>Focus Timer</h2>
+      <p>Last session: <span id="last-focus">Not started</span></p>
+      <a href="focus.html" class="btn">Go to Timer</a>
+    </div>
+
+    <!-- Tasks Summary -->
+    <div class="card">
+      <h2>Tasks</h2>
+      <ul id="task-summary"></ul>
+      <a href="tasks.html" class="btn">Go to Tasks</a>
+    </div>
+
+    <!-- Notes Summary -->
+    <div class="card">
+      <h2>Notes</h2>
+      <p id="notes-summary">No notes yet</p>
+      <a href="notes.html" class="btn">Go to Notes</a>
+    </div>
+
+  </div>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>
